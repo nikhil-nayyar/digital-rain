@@ -1,0 +1,18 @@
+[package]
+name = "digital-rain"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11.8"
+winit = { version = "0.30", features = ["android-native-activity"] }
+show-image = "0.14.1"
+pollster = "0.3"
+
+[dependencies.nokhwa]
+version = "0.10"
+# Use the native input backends, enable WGPU integration
+features = ["input-native", "output-wgpu"]
+
