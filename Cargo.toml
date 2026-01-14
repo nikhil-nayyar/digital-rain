@@ -10,6 +10,8 @@ env_logger = "0.11.8"
 winit = { version = "0.30", features = ["android-native-activity"] }
 show-image = "0.14.1"
 pollster = "0.3"
+image = "0.25.9"
+terminal_size = "0.4.3"
 
 [dependencies.nokhwa]
 version = "0.10"
